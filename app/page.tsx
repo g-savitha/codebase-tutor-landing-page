@@ -211,6 +211,12 @@ export default function Home() {
           <p>A grounded repository guide and voice-based knowledge test inside VS Code.</p>
           <nav aria-label="Footer navigation"><a href="#modes">Product</a><a href="#workflow">How it works</a><a href="#contribute">Contribute</a><a href="#setup">Setup</a></nav>
           <small>MIT licensed · Public repository and installation URLs are not yet verified.</small>
+          <p className="footer-authors">
+            Built with ❤️ by {' '}
+            <a href="https://github.com/sharadcodes/" target="_blank" rel="noreferrer">@sharadcodes</a>,{' '}
+            <a href="https://github.com/g-savitha/" target="_blank" rel="noreferrer">@g-savitha</a>, and{' '}
+            <a href="https://github.com/iamnabina" target="_blank" rel="noreferrer">@iamnabina</a>
+          </p>
         </section>
       </footer>
     </Theme>
