@@ -217,7 +217,7 @@ img { display: block; }
 .site-footer { padding: 24px; color: var(--color-paper-white); background: var(--color-ink-black); }
 .footer-shell { display: grid; grid-template-columns: 1fr 1.3fr 1fr; gap: 24px; align-items: center; padding-block: 34px; }
 .footer-shell > p { color: var(--color-dark-text-secondary); font-size: 14px; }
-.footer-authors { grid-column: 1 / -1; margin: 0; color: var(--color-dark-text-secondary); font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.footer-authors { display: flex; flex-wrap: wrap; gap: 0 .3em; grid-column: 1 / -1; margin: 0; color: var(--color-dark-text-secondary); font-size: 14px; }
 .footer-shell nav { display: flex; justify-content: flex-end; gap: 22px; font-size: 13px; }
 .site-footer a { position: relative; color: #d4d4d4; transition: color 150ms ease; }
 .site-footer a::after { content: ""; position: absolute; left: 0; bottom: -2px; width: 100%; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform 180ms ease; }

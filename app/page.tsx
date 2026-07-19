@@ -212,10 +212,10 @@ export default function Home() {
           <nav aria-label="Footer navigation"><a href="#modes">Product</a><a href="#workflow">How it works</a><a href="#contribute">Contribute</a><a href="#setup">Setup</a></nav>
           <small>MIT licensed · Public repository and installation URLs are not yet verified.</small>
           <p className="footer-authors">
-            Built with ❤️ by {' '}
-            <a href="https://github.com/sharadcodes/" target="_blank" rel="noreferrer">@sharadcodes</a>,{' '}
-            <a href="https://github.com/g-savitha/" target="_blank" rel="noreferrer">@g-savitha</a>, and{' '}
-            <a href="https://github.com/iamnabina" target="_blank" rel="noreferrer">@iamnabina</a>
+            <span>Built with ❤️ by</span>{' '}
+            <span><a href="https://github.com/sharadcodes/" target="_blank" rel="noreferrer">@sharadcodes</a>,</span>{' '}
+            <span><a href="https://github.com/g-savitha/" target="_blank" rel="noreferrer">@g-savitha</a>, and</span>{' '}
+            <span><a href="https://github.com/iamnabina" target="_blank" rel="noreferrer">@iamnabina</a></span>
           </p>
         </section>
       </footer>
