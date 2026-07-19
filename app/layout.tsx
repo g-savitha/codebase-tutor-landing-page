@@ -5,20 +5,20 @@ import "@astryxdesign/theme-neutral/theme.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "AI CodeSensei — Understand it. Then test your knowledge.",
+  title: "AI CodeSensei — Build the mental model. Prove it.",
   description:
-    "A VS Code extension that creates a grounded repository guide, surfaces safe first contributions, and tests your knowledge with code-aware voice questions.",
+    "An AI-powered VS Code tutor that helps developers understand unfamiliar codebases through repository-grounded guidance and active recall.",
   openGraph: {
-    title: "AI CodeSensei — Understand it. Then test your knowledge.",
+    title: "AI CodeSensei — Build the mental model. Prove it.",
     description:
-      "Turn an unfamiliar repository into a practical guide, then let AI CodeSensei test your understanding with questions grounded in the source.",
+      "Turn an unfamiliar repository into a guided learning experience, then test your understanding against the source.",
     type: "website",
   },
   twitter: {
     card: "summary",
-    title: "AI CodeSensei — Understand it. Then test your knowledge.",
+    title: "AI CodeSensei — Build the mental model. Prove it.",
     description:
-      "A repository guide and voice-driven knowledge test inside VS Code.",
+      "Repository-grounded guidance and voice-driven active recall inside VS Code.",
   },
   icons: { icon: "/product-icon.svg" },
 };
