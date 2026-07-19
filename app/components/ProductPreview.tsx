@@ -1,11 +1,11 @@
 const transcript = [
-  { role: "CodeSensei", text: "Why does this provider switch to chained mode here?" },
+  { role: "AI CodeSensei", text: "Why does this provider switch to chained mode here?" },
   { role: "you", text: "Because auto mode falls back when a realtime key is missing." },
 ];
 
 export function ProductPreview({ compact = false }: { compact?: boolean }) {
   return (
-    <figure className={compact ? "product-preview preview-compact" : "product-preview"} aria-label="CodeSensei opening a source file while testing the user's knowledge">
+    <figure className={compact ? "product-preview preview-compact" : "product-preview"} aria-label="AI CodeSensei opening a source file while testing the user's knowledge">
       <aside className="vscode-rail" aria-hidden="true">
         <span className="rail-mark">IL</span>
         <span>⌕</span>
@@ -14,7 +14,7 @@ export function ProductPreview({ compact = false }: { compact?: boolean }) {
       </aside>
       <section className="extension-panel">
         <header className="mock-bar">
-          <span>CodeSensei</span>
+          <span>AI CodeSensei</span>
           <span>•••</span>
         </header>
         <p className="mock-label">SESSION</p>

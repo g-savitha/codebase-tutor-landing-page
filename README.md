@@ -1,6 +1,6 @@
-# CodeSensei landing page
+# AI CodeSensei landing page
 
-An independent Next.js landing page for the CodeSensei VS Code extension. It uses the cream-paper engineering-notebook direction in the repository's `DESIGN.md`, Astryx core components and neutral theme, and verified product behavior from the extension's current development history.
+An independent Next.js landing page for the AI CodeSensei VS Code extension. It uses the cream-paper engineering-notebook direction in the repository's `DESIGN.md`, Astryx core components and neutral theme, and verified product behavior from the extension's current development history.
 
 ## Local development
 
@@ -27,7 +27,7 @@ npm run start
 Import the existing repository and use these settings:
 
 - Framework preset: Next.js
-- Root directory: `codebase-tutor-landing-page`
+- Root directory: `ai-codesensei`
 - Install command: `npm install` (or leave the Vercel default)
 - Build command: `npm run build`
 - Output directory: leave blank; Next.js manages it

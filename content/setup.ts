@@ -33,7 +33,7 @@ export const setupSteps: SetupStep[] = [
     summary: "Refresh discovered agents, inspect availability, then select one for repository analysis.",
     status: "verified",
     detail:
-      "CodeSensei reads the ACP registry and an optional local Windsurf registry. Agent-specific model, reasoning, mode, and sandbox options can be configured when the agent exposes them.",
+      "AI CodeSensei reads the ACP registry and an optional local Windsurf registry. Agent-specific model, reasoning, mode, and sandbox options can be configured when the agent exposes them.",
   },
   {
     id: "voice",

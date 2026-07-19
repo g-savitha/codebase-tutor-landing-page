@@ -8,7 +8,7 @@ const workflow = [
   ["01", "Open a repository", "Give the extension a workspace to investigate."],
   ["02", "Pick an ACP agent", "Refresh discovery, inspect availability, and choose the agent."],
   ["03", "Generate your guide", "Choose Quick, Guided, or Deep and create CODESENSEI.md."],
-  ["04", "Test your knowledge", "CodeSensei opens relevant source and asks focused voice questions."],
+  ["04", "Test your knowledge", "AI CodeSensei opens relevant source and asks focused voice questions."],
 ];
 
 const features = [
@@ -26,9 +26,9 @@ export default function Home() {
       <a className="skip-link" href="#main">Skip to content</a>
       <header className="site-header">
         <nav className="nav-shell" aria-label="Primary navigation">
-          <a className="brand" href="#top" aria-label="CodeSensei home">
+          <a className="brand" href="#top" aria-label="AI CodeSensei home">
             <Image src="/product-icon.svg" alt="" width={30} height={30} priority />
-            <span>CodeSensei</span>
+            <span>AI CodeSensei</span>
           </a>
           <ul className="nav-links">
             <li><a href="#modes">Product</a></li>
@@ -46,7 +46,7 @@ export default function Home() {
             <p className="eyebrow"><span className="live-dot" /> Guided codebase learning for VS Code</p>
             <h1>Understand it. Then test what you know.</h1>
             <p className="hero-lede">
-              CodeSensei turns an unfamiliar repository into a grounded learning guide, surfaces safe places to contribute, then tests your mental model by asking focused questions about the code.
+              AI CodeSensei turns an unfamiliar repository into a grounded learning guide, surfaces safe places to contribute, then tests your mental model by asking focused questions about the code.
             </p>
             <p className="hero-note">Read the code that matters. Build a mental model. Put it to work.</p>
             <nav className="hero-actions" aria-label="Hero actions">
@@ -54,7 +54,7 @@ export default function Home() {
               <a className="button button-ghost" href="#setup">Read setup notes</a>
             </nav>
             <dl className="hero-facts">
-              <div><dt>Guide</dt><dd>CODESENSEI.md</dd></div>
+              <div><dt>Guide</dt><dd>AI CodeSensei.md</dd></div>
               <div><dt>Interface</dt><dd>Inside VS Code</dd></div>
               <div><dt>License</dt><dd>MIT</dd></div>
             </dl>
@@ -72,7 +72,7 @@ export default function Home() {
             <article className="mode-card mode-analysis">
               <header><span>01 / LEARN</span><span>CODE TUTOR</span></header>
               <h3>Generate a codebase guide</h3>
-              <p>A selected ACP agent creates CODESENSEI.md with entry points, architecture, control flow, setup, key files, unknowns, and practical first contributions.</p>
+              <p>A selected ACP agent creates AI CodeSensei.md with entry points, architecture, control flow, setup, key files, unknowns, and practical first contributions.</p>
               <ol className="analysis-log" aria-label="Repository analysis progress">
                 <li><span>✓</span> Starting ACP agent</li>
                 <li><span>✓</span> Reading workspace structure</li>
@@ -83,9 +83,9 @@ export default function Home() {
             <article className="mode-card mode-voice">
               <header><span>02 / TEST</span><span>KNOWLEDGE CHECK</span></header>
               <h3>Knowledge Check</h3>
-              <p>CodeSensei asks the questions. Answer naturally while it opens relevant files, highlights the code, and probes how well you understand it.</p>
+              <p>AI CodeSensei asks the questions. Answer naturally while it opens relevant files, highlights the code, and probes how well you understand it.</p>
               <blockquote>
-                <span>CodeSensei · now</span>
+                <span>AI CodeSensei · now</span>
                 “What trade-off is this fallback making, and when would you choose realtime instead?”
               </blockquote>
               <p className="voice-status"><i /><span>Listening</span><b>00:08</b><em>||||||||</em></p>
@@ -149,9 +149,9 @@ export default function Home() {
               <li><span>03</span><strong>Keep unknowns visible</strong><small>The guide calls out what could not be verified.</small></li>
             </ul>
           </header>
-          <article className="guide-page" aria-label="Generated CodeSensei contribution guide preview">
-            <header><span>CODESENSEI.md</span><span>Guided Walkthrough</span></header>
-            <p className="guide-kicker">CodeSensei GUIDE</p>
+          <article className="guide-page" aria-label="Generated AI CodeSensei contribution guide preview">
+            <header><span>AI CodeSensei.md</span><span>Guided Walkthrough</span></header>
+            <p className="guide-kicker">AI CodeSensei GUIDE</p>
             <h3>Where to contribute first</h3>
             <p>Begin with a change that teaches one complete path through the system without crossing provider boundaries.</p>
             <section>
@@ -207,7 +207,7 @@ export default function Home() {
 
       <footer className="site-footer">
         <section className="section-shell footer-shell">
-          <a className="brand footer-brand" href="#top"><Image src="/product-icon.svg" alt="" width={30} height={30} /><span>CodeSensei</span></a>
+          <a className="brand footer-brand" href="#top"><Image src="/product-icon.svg" alt="" width={30} height={30} /><span>AI CodeSensei</span></a>
           <p>A grounded repository guide and voice-based knowledge test inside VS Code.</p>
           <nav aria-label="Footer navigation"><a href="#modes">Product</a><a href="#workflow">How it works</a><a href="#contribute">Contribute</a><a href="#setup">Setup</a></nav>
           <small>MIT licensed · Public repository and installation URLs are not yet verified.</small>
