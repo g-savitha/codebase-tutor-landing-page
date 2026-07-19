@@ -37,4 +37,4 @@ The site is statically rendered and needs no environment variables, backend, dat
 
 ## Content maintenance
 
-Setup-guide content lives in `content/setup.ts`. The public installation link and detailed provider walkthrough remain deliberately incomplete until verified targets and final instructions are supplied. No public repository URL is linked because none is declared in the extension's root `package.json`.
+Setup-guide content lives in `content/setup.ts`. The extension installation link points to its Visual Studio Marketplace listing; provider walkthrough details can be expanded there as they are verified.

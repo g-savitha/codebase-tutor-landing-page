@@ -3,6 +3,7 @@ import { neutralTheme } from "@astryxdesign/theme-neutral/built";
 import Image from "next/image";
 import { ProductPreview } from "./components/ProductPreview";
 import { SetupGuide } from "./components/SetupGuide";
+import { marketplaceUrl } from "../content/setup";
 
 const workflow = [
   ["01", "Open a repository", "Give the extension a workspace to investigate."],
@@ -36,7 +37,7 @@ export default function Home() {
             <li><a href="#contribute">Contribute</a></li>
             <li><a href="#setup">Setup</a></li>
           </ul>
-          <a className="nav-cta" href="#setup">Set up the extension <span aria-hidden="true">↗</span></a>
+          <a className="nav-cta" href={marketplaceUrl} target="_blank" rel="noreferrer">Install the extension <span aria-hidden="true">↗</span></a>
         </nav>
       </header>
 
@@ -210,7 +211,7 @@ export default function Home() {
           <a className="brand footer-brand" href="#top"><Image src="/product-icon.svg" alt="" width={30} height={30} /><span>AI CodeSensei</span></a>
           <p>A grounded repository guide and voice-based knowledge test inside VS Code.</p>
           <nav aria-label="Footer navigation"><a href="#modes">Product</a><a href="#workflow">How it works</a><a href="#contribute">Contribute</a><a href="#setup">Setup</a></nav>
-          <small>MIT licensed · Public repository and installation URLs are not yet verified.</small>
+          <small>MIT licensed · Installation available from the Visual Studio Marketplace.</small>
           <p className="footer-authors">
             <span>Built with ❤️ by</span>{' '}
             <span><a href="https://github.com/sharadcodes/" target="_blank" rel="noreferrer">@sharadcodes</a>,</span>{' '}

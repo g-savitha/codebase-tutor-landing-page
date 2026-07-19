@@ -1,7 +1,7 @@
 "use client";
 
 import { Collapsible, CollapsibleGroup } from "@astryxdesign/core/Collapsible";
-import { setupSteps } from "../../content/setup";
+import { marketplaceUrl, setupSteps } from "../../content/setup";
 
 export function SetupGuide() {
   return (
@@ -10,12 +10,12 @@ export function SetupGuide() {
         <p className="eyebrow">Setup notebook · draft 01</p>
         <h2 id="setup-title">Ready when your stack is.</h2>
         <p>
-          The structure is in place. Verified basics are included now; the final installation and provider walkthrough can drop into one typed content file later.
+          Follow the verified installation path below, then configure the provider and audio options that fit your setup.
         </p>
       </header>
       <article className="setup-panel">
         <header className="setup-panel-header">
-          <span>codebase-tutor/setup</span>
+          <span>ai-codesensei/setup</span>
           <span>6 checkpoints</span>
         </header>
         <CollapsibleGroup type="single" defaultValue="prerequisites" hasDividers>
@@ -36,7 +36,16 @@ export function SetupGuide() {
                 </span>
               }
             >
-              <p className="setup-detail">{step.detail}</p>
+              <p className="setup-detail">
+                {step.id === "install" ? (
+                  <>
+                    {step.detail}{" "}
+                    <a className="marketplace-link" href={marketplaceUrl} target="_blank" rel="noreferrer">
+                      Open the Marketplace listing ↗
+                    </a>
+                  </>
+                ) : step.detail}
+              </p>
             </Collapsible>
           ))}
         </CollapsibleGroup>

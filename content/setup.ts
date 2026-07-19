@@ -7,6 +7,9 @@ export type SetupStep = {
   detail: string;
 };
 
+export const marketplaceUrl =
+  "https://marketplace.visualstudio.com/items?itemName=sharadcodes--g-savitha--iamnabina.ai-codesensei";
+
 export const setupSteps: SetupStep[] = [
   {
     id: "prerequisites",
@@ -21,10 +24,10 @@ export const setupSteps: SetupStep[] = [
     id: "install",
     number: "02",
     title: "Install the extension",
-    summary: "A final public installation target has not been verified yet.",
-    status: "placeholder",
+    summary: "Install AI CodeSensei from the Visual Studio Marketplace.",
+    status: "verified",
     detail:
-      "Installation copy and the final link belong here once a Marketplace listing, release artifact, or other supported distribution path is confirmed.",
+      "Open the AI CodeSensei listing in the Visual Studio Marketplace, select Install, and confirm the extension opens in VS Code.",
   },
   {
     id: "agent",
