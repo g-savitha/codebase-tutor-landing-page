@@ -12,7 +12,7 @@ export const setupSteps: SetupStep[] = [
     id: "prerequisites",
     number: "01",
     title: "Check the prerequisites",
-    summary: "VS Code 1.90+, audio tools for Test My Knowledge, and an available ACP agent.",
+    summary: "VS Code 1.90+, audio tools for Knowledge Check, and an available ACP agent.",
     status: "verified",
     detail:
       "The extension currently requires VS Code 1.90 or newer. Microphone capture uses ffmpeg, and speaker playback works best with ffplay available. Provider credentials and an ACP-compatible agent are configured separately.",
@@ -33,7 +33,7 @@ export const setupSteps: SetupStep[] = [
     summary: "Refresh discovered agents, inspect availability, then select one for repository analysis.",
     status: "verified",
     detail:
-      "Codebase Tutor reads the ACP registry and an optional local Windsurf registry. Agent-specific model, reasoning, mode, and sandbox options can be configured when the agent exposes them.",
+      "CodeSensei reads the ACP registry and an optional local Windsurf registry. Agent-specific model, reasoning, mode, and sandbox options can be configured when the agent exposes them.",
   },
   {
     id: "voice",
@@ -51,15 +51,15 @@ export const setupSteps: SetupStep[] = [
     summary: "Use the extension’s built-in audio checks before starting.",
     status: "verified",
     detail:
-      "The Home view includes microphone and speaker tests, audio-device selection, silence timing, and listening-beep controls so you can confirm the conversation loop before Test My Knowledge.",
+      "The Home view includes microphone and speaker tests, audio-device selection, silence timing, and listening-beep controls so you can confirm the conversation loop before Knowledge Check.",
   },
   {
     id: "first-session",
     number: "06",
-    title: "Create a guide or start Test My Knowledge",
+    title: "Create a guide or start Knowledge Check",
     summary: "Open a workspace, select an agent, then choose your learning path.",
     status: "verified",
     detail:
-      "Code Tutor can write CODEBASE_TUTOR.md with architecture, setup, key files, and safe first contributions. Test My Knowledge opens relevant source ranges, asks you one focused question at a time, and stops when you ask or the configured question limit is reached.",
+      "Code Tutor can write CODESENSEI.md with architecture, setup, key files, and safe first contributions. Knowledge Check opens relevant source ranges, asks you one focused question at a time, and stops when you ask or the configured question limit is reached.",
   },
 ];

@@ -1,6 +1,6 @@
-# Codebase Tutor landing page
+# CodeSensei landing page
 
-An independent Next.js landing page for the Codebase Tutor VS Code extension. It uses the cream-paper engineering-notebook direction in the repository's `DESIGN.md`, Astryx core components and neutral theme, and verified product behavior from the extension's current development history.
+An independent Next.js landing page for the CodeSensei VS Code extension. It uses the cream-paper engineering-notebook direction in the repository's `DESIGN.md`, Astryx core components and neutral theme, and verified product behavior from the extension's current development history.
 
 ## Local development
 

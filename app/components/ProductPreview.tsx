@@ -1,11 +1,11 @@
 const transcript = [
-  { role: "codebase tutor", text: "Why does this provider switch to chained mode here?" },
+  { role: "CodeSensei", text: "Why does this provider switch to chained mode here?" },
   { role: "you", text: "Because auto mode falls back when a realtime key is missing." },
 ];
 
 export function ProductPreview({ compact = false }: { compact?: boolean }) {
   return (
-    <figure className={compact ? "product-preview preview-compact" : "product-preview"} aria-label="Codebase Tutor opening a source file while testing the user's knowledge">
+    <figure className={compact ? "product-preview preview-compact" : "product-preview"} aria-label="CodeSensei opening a source file while testing the user's knowledge">
       <aside className="vscode-rail" aria-hidden="true">
         <span className="rail-mark">IL</span>
         <span>⌕</span>
@@ -14,7 +14,7 @@ export function ProductPreview({ compact = false }: { compact?: boolean }) {
       </aside>
       <section className="extension-panel">
         <header className="mock-bar">
-          <span>CODEBASE TUTOR</span>
+          <span>CodeSensei</span>
           <span>•••</span>
         </header>
         <p className="mock-label">SESSION</p>
@@ -24,7 +24,7 @@ export function ProductPreview({ compact = false }: { compact?: boolean }) {
           <dt>Difficulty</dt><dd>Adaptive</dd>
           <dt>Questions</dt><dd>03 / ∞</dd>
         </dl>
-        <button className="mock-stop" type="button" aria-label="Stop Test My Knowledge preview">Stop session</button>
+        <button className="mock-stop" type="button" aria-label="Stop Knowledge Check preview">Stop session</button>
         <p className="mock-label">TRANSCRIPT</p>
         <ol className="transcript">
           {transcript.map((message) => (
